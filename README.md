@@ -8,7 +8,7 @@
 
  This repository presents data, background information, and results for the work "***Modelling Human Optimal Seeking Behaviour During Evaluation of Process Models With Subjective Complexity***" at the 26th International Conference on Computational Sciences (ICCS - 2026)
 
-**Publication Link**: doi......
+**Publication Link**: https://link.springer.com/chapter/10.1007/978-3-032-29924-6_26
 
 **Gitrepo link**: github.com/maddoxx02/ICCS-2026-Modelling-Optimal-Seeking
 
